@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>ANC PRO SYSTEM</title>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="header">
+  <h1>⚡ ANC PRO SYSTEM</h1>
+  <div class="status">● LIVE</div>
+</div>
+
+<div class="grid">
+
+  <div class="card">
+    <h3>🎯 BEAMFORMING RADAR</h3>
+    <canvas id="radar"></canvas>
+  </div>
+
+  <div class="card">
+    <h3>📊 ANC EFFICIENCY</h3>
+    <div class="meter">
+      <div id="meterFill"></div>
+      <span id="meterText">0%</span>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>🌌 3D SPECTRUM</h3>
+    <div id="threeContainer"></div>
+  </div>
+
+  <div class="card large">
+    <h3>REAL TIME SIGNAL</h3>
+    <canvas id="raw"></canvas>
+  </div>
+
+  <div class="card large">
+    <h3>FFT SPECTRUM</h3>
+    <canvas id="fft"></canvas>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
